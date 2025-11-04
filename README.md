@@ -1,0 +1,1 @@
+# Cooperativa UI (Web Responsive)\nAbrir index.html en tu navegador. KPIs y tablas se llenan con datos falsos Jul–Oct 2025.
